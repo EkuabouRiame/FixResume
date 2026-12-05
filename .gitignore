@@ -1,0 +1,43 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Node.js
+node_modules/
+dist/
+.vite/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Backup files
+*.bak
+*.backup.*
+*.log
+
+# Private resume documents
+*.pdf
+*.docx
+uploads/
+resumes/
+temp/
+
+# AI models
+*.gguf
+*.safetensors
+.ollama/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+*.backup

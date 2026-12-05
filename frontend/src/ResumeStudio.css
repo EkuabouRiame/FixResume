@@ -1,0 +1,386 @@
+﻿.studio-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #f1f5f9;
+  color: #0f172a;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  overflow: hidden;
+}
+
+.studio-overlay * {
+  box-sizing: border-box;
+}
+
+.studio-header {
+  position: static;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 25px;
+  background: white;
+  border-bottom: 1px solid #e2e8f0;
+  flex-shrink: 0;
+}
+
+.studio-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #2563eb;
+}
+
+.studio-brand h2 {
+  font-size: 19px;
+  color: #0f172a;
+  margin: 0;
+}
+
+.studio-brand small {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.studio-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.studio-download {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.studio-download:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.studio-close {
+  background: #f1f5f9;
+  border: none;
+  color: #334155;
+  border-radius: 8px;
+  padding: 9px;
+  cursor: pointer;
+}
+
+.studio-workspace {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 240px 340px minmax(0, 1fr);
+  overflow: hidden;
+}
+
+.studio-sidebar,
+.studio-editor {
+  background: white;
+  padding: 20px;
+  overflow-y: auto;
+  border-right: 1px solid #e2e8f0;
+}
+
+.studio-overlay h3 {
+  font-size: 16px;
+  margin: 0 0 8px;
+}
+
+.studio-overlay p {
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.studio-template-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.studio-template {
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  padding: 8px;
+  background: white;
+  cursor: pointer;
+  min-width: 0;
+}
+
+.studio-template.selected {
+  border: 2px solid #2563eb;
+  background: #eff6ff;
+}
+
+.studio-template span {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.template-thumbnail {
+  aspect-ratio: 1 / 1.414;
+  padding: 8px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+}
+
+.thumbnail-name {
+  height: 5px;
+  width: 70%;
+  background: var(--template-accent);
+  margin-bottom: 4px;
+}
+
+.thumbnail-contact {
+  height: 2px;
+  width: 90%;
+  background: #94a3b8;
+}
+
+.thumbnail-section {
+  margin-top: 8px;
+}
+
+.thumbnail-heading {
+  height: 3px;
+  width: 45%;
+  background: var(--template-accent);
+  margin-bottom: 4px;
+}
+
+.thumbnail-line {
+  height: 2px;
+  width: 100%;
+  background: #cbd5e1;
+  margin-bottom: 3px;
+}
+
+.thumbnail-line.short {
+  width: 70%;
+}
+
+.template-thumbnail.classic {
+  --template-accent: #111827 !important;
+}
+
+.template-thumbnail.classic .thumbnail-name {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.template-thumbnail.premium {
+  border-left: 15px solid var(--template-accent);
+}
+
+.template-thumbnail.minimal .thumbnail-heading {
+  background: #64748b;
+}
+
+.studio-customize {
+  border-top: 1px solid #e2e8f0;
+  padding-top: 20px;
+}
+
+.studio-overlay label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  margin: 14px 0 8px;
+}
+
+.studio-colors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.studio-colors button {
+  width: 24px;
+  height: 24px;
+  border: 2px solid white;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.studio-colors button.active {
+  outline: 2px solid #94a3b8;
+}
+
+.studio-overlay select,
+.studio-field input,
+.studio-overlay textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #dbe2ea;
+  border-radius: 7px;
+  background: white;
+  color: #1e293b;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+.studio-overlay textarea {
+  resize: vertical;
+  line-height: 1.6;
+  min-height: 90px;
+}
+
+.studio-overlay input:focus,
+.studio-overlay textarea:focus,
+.studio-overlay select:focus {
+  border-color: #2563eb;
+}
+
+.studio-editor h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.studio-section {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  margin-top: 12px;
+  overflow: hidden;
+}
+
+.studio-section summary {
+  padding: 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  background: #f8fafc;
+}
+
+.studio-section textarea {
+  border: none;
+  border-radius: 0;
+}
+
+.studio-overlay .studio-review {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: #eff6ff;
+  padding: 14px;
+  border-radius: 8px;
+  margin-top: 20px;
+  line-height: 1.7;
+}
+
+.studio-review input {
+  flex-shrink: 0;
+  accent-color: #2563eb;
+  margin-top: 4px;
+}
+
+.studio-privacy {
+  margin-top: 24px;
+  display: flex;
+  gap: 8px;
+  color: #16a34a;
+}
+
+.studio-privacy svg {
+  flex-shrink: 0;
+}
+
+.studio-preview {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  background: #e2e8f0;
+}
+
+.studio-preview-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  padding: 15px 20px;
+}
+
+.studio-preview-header h3 {
+  margin: 0;
+}
+
+.studio-preview-header span {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.studio-preview iframe {
+  flex: 1;
+  min-height: 0;
+  border: none;
+}
+
+@media (max-width: 1100px) {
+  .studio-workspace {
+    grid-template-columns: 190px 280px minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 800px) {
+  .studio-overlay {
+    overflow-y: auto;
+  }
+
+  .studio-workspace {
+    display: flex;
+    flex-direction: column;
+    overflow: visible;
+    flex: none;
+  }
+
+  .studio-sidebar,
+  .studio-editor {
+    overflow: visible;
+    border-bottom: 1px solid #e2e8f0;
+  }
+
+  .studio-template-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .studio-preview {
+    height: 850px;
+  }
+
+  .studio-header {
+    padding: 12px;
+  }
+
+  .studio-brand h2 {
+    font-size: 14px;
+  }
+
+  .studio-brand small {
+    display: none;
+  }
+
+  .studio-download {
+    padding: 10px;
+    font-size: 12px;
+  }
+}
